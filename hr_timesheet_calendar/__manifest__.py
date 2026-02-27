@@ -13,6 +13,7 @@
     "depends": [
         "hr_timesheet",
         "project_timesheet_time_control",
+        "sale_timesheet"
     ],
     "data": [
         "views/hr_timesheet_views.xml",
